@@ -51,6 +51,6 @@ issued:
 pdf: https://raw.githubusercontent.com/mlresearch/v291/main/assets/rossellini25a/rossellini25a.pdf
 extras:
 - label: Supplementary ZIP
-  link: https://raw.githubusercontent.com/mlresearch/v291/main/assets/assets/rossellini25a/rossellini25a-supp.zip
+  link: https://raw.githubusercontent.com/mlresearch/v291/main/assets/rossellini25a/rossellini25a-supp.zip
 # Format based on Martin Fenner's citeproc: https://blog.front-matter.io/posts/citeproc-yaml-for-bibliographies/
 ---
